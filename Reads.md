@@ -6,7 +6,7 @@ We need knowledge of [**Kaldi**](http://kaldi-asr.org/doc/) speech recognition t
 
 [A tutorial on hidden Markov models and selected applications in speech recognition](https://www.ece.ucsb.edu/Faculty/Rabiner/ece259/Reprints/tutorial%20on%20hmm%20and%20applications.pdf)
 
-[SPEECH RECOGNITION WITH DEEP RECURRENT NEURAL NETWORKS](https://arxiv.org/pdf/1303.5778.pdf)?)
+[SPEECH RECOGNITION WITH DEEP RECURRENT NEURAL NETWORKS](https://arxiv.org/pdf/1303.5778.pdf)
 
 [HYBRID SPEECH RECOGNITION WITH DEEP BIDIRECTIONAL LSTM](https://www.cs.toronto.edu/~graves/asru_2013.pdf)
 
