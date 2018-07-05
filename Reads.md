@@ -10,7 +10,7 @@ We need knowledge of [**Kaldi**](http://kaldi-asr.org/doc/) speech recognition t
 
 [HYBRID SPEECH RECOGNITION WITH DEEP BIDIRECTIONAL LSTM](https://www.cs.toronto.edu/~graves/asru_2013.pdf)
 
-       [Image2speech: Automatically generating audio descriptions of images](http://odettescharenborg.ruhosting.nl/wp-content/uploads/2015/02/ICNLSSP.2.2017.pdf)
+[Image2speech: Automatically generating audio descriptions of images](http://odettescharenborg.ruhosting.nl/wp-content/uploads/2015/02/ICNLSSP.2.2017.pdf)
 
 [Multi-Task Learning using Mismatched Transcription for Under-Resourced Speech Recognition](http://oar.a-star.edu.sg/jspui/bitstream/123456789/2243/1/Chen2017-mismatched.pdf)
 
