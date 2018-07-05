@@ -2,6 +2,7 @@ We need knowledge of [**Kaldi**](http://kaldi-asr.org/doc/) speech recognition t
 
 
 **Research papers**
+
 [Weighted Finite-State Transducers in Speech Recognition](https://cs.nyu.edu/~mohri/pub/csl01.pdf)
 
 [A tutorial on hidden Markov models and selected applications in speech recognition](https://www.ece.ucsb.edu/Faculty/Rabiner/ece259/Reprints/tutorial%20on%20hmm%20and%20applications.pdf)
